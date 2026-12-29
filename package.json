@@ -6,6 +6,7 @@
   "engines": {
     "node": ">=22"
   },
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
